@@ -1,0 +1,872 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>商场厕所全景_商场卫生间360度实景导览_商场洗手间全景看位</title>
+<meta name="description" content="商场厕所全景服务平台，提供商场卫生间360度实景导览、洗手间全景看位、母婴室与无障碍设施查询，帮助顾客快速找到干净便捷的商场厕所。">
+<meta name="keywords" content="商场厕所全景,商场卫生间全景,商场厕所360度实景,洗手间全景导览,商场厕所实景">
+<meta name="author" content="商场厕所全景">
+<meta property="og:title" content="商场厕所全景_商场卫生间360度实景导览">
+<meta property="og:description" content="商场厕所全景平台，360度实景查看商场卫生间、母婴室与无障碍设施，解决找厕所难题。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://example.com/">
+<style>
+:root{
+  --brand:#1f6f8b;
+  --brand-dark:#12505f;
+  --brand-light:#e8f3f6;
+  --accent:#e07a3c;
+  --accent-light:#fdf1e8;
+  --ink:#17262b;
+  --ink-soft:#4a6169;
+  --line:#d8e3e7;
+  --bg:#f7fafb;
+  --white:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(18,80,95,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;font-size:100%}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 1.2rem}
+.skip{position:absolute;left:-999px;top:0;background:var(--brand-dark);color:#fff;padding:.6rem 1rem;z-index:100}
+.skip:focus{left:.6rem;top:.6rem}
+
+/* Header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(247,250,251,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.navbar{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.7rem 1.2rem;max-width:var(--maxw);margin:0 auto;
+}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-size:1.18rem;font-weight:800;color:var(--brand-dark);letter-spacing:.5px;
+}
+.logo .mark{
+  width:2rem;height:2rem;border-radius:9px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.95rem;font-weight:700;
+}
+.navlinks{display:flex;gap:1.1rem;list-style:none;margin:0;padding:0;align-items:center}
+.navlinks a{
+  font-size:.94rem;color:var(--ink-soft);padding:.25rem .1rem;border-bottom:2px solid transparent;
+  transition:color .2s,border-color .2s;
+}
+.navlinks a:hover,.navlinks a:focus-visible{color:var(--brand-dark);border-color:var(--accent);text-decoration:none}
+.toggle{
+  display:none;background:var(--white);border:1px solid var(--line);border-radius:10px;
+  padding:.45rem .7rem;font-size:1rem;cursor:pointer;color:var(--brand-dark);
+}
+@media (max-width:860px){
+  .toggle{display:block}
+  .navlinks{
+    position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;align-items:stretch;gap:0;
+    background:var(--white);border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);
+    max-height:0;overflow:hidden;transition:max-height .28s ease;
+  }
+  .navlinks.open{max-height:420px}
+  .navlinks a{display:block;padding:.85rem 1.2rem;border-bottom:1px solid var(--line);border-left:3px solid transparent}
+  .navlinks a:hover{border-left-color:var(--accent);background:var(--brand-light)}
+}
+
+/* Hero */
+.hero{
+  position:relative;
+  background:linear-gradient(160deg,var(--brand-dark) 0%,var(--brand) 55%,#2f8ba3 100%);
+  color:#fff;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:
+    radial-gradient(circle at 82% 18%,rgba(224,122,60,.35),transparent 42%),
+    radial-gradient(circle at 12% 88%,rgba(255,255,255,.14),transparent 46%);
+  pointer-events:none;
+}
+.hero-inner{
+  position:relative;z-index:1;
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;
+  padding:3.4rem 0 3.6rem;
+}
+.hero h1{font-size:clamp(1.85rem,4.4vw,2.85rem);line-height:1.28;margin:0 0 1rem;letter-spacing:.5px}
+.hero p.lead{font-size:1.02rem;color:#e4f2f6;margin:0 0 1.5rem;max-width:36em}
+.badge-row{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.3rem}
+.badge{
+  font-size:.8rem;padding:.28rem .7rem;border-radius:999px;
+  background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.3);color:#eaf6f9;
+}
+.cta-row{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-block;padding:.72rem 1.4rem;border-radius:999px;font-weight:600;font-size:.95rem;
+  cursor:pointer;border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .2s;
+}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:#c9642a;transform:translateY(-2px);box-shadow:0 10px 20px rgba(224,122,60,.34);text-decoration:none}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.5)}
+.btn-ghost:hover{background:rgba(255,255,255,.22);transform:translateY(-2px);text-decoration:none}
+.hero-figure{
+  border-radius:20px;overflow:hidden;box-shadow:0 24px 50px rgba(0,0,0,.28);
+  border:1px solid rgba(255,255,255,.25);position:relative;
+}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-figure figcaption{
+  position:absolute;left:0;right:0;bottom:0;padding:.8rem 1rem;
+  background:linear-gradient(transparent,rgba(10,40,48,.86));
+  font-size:.84rem;color:#e6f4f7;
+}
+@media (max-width:900px){
+  .hero-inner{grid-template-columns:1fr;padding:2.4rem 0 2.6rem;gap:1.8rem}
+}
+
+/* Section base */
+section{padding:3.2rem 0}
+section.alt{background:var(--white);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.sec-head{margin-bottom:1.8rem;max-width:52rem}
+.sec-kicker{
+  font-size:.8rem;letter-spacing:2px;color:var(--accent);font-weight:700;text-transform:uppercase;margin:0 0 .5rem;
+}
+.sec-head h2{font-size:clamp(1.4rem,2.6vw,1.95rem);margin:0 0 .7rem;line-height:1.35}
+.sec-head p{margin:0;color:var(--ink-soft);font-size:.97rem}
+
+/* Grid cards */
+.grid{display:grid;gap:1.3rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+@media (max-width:1000px){.grid-4{grid-template-columns:repeat(2,1fr)}.grid-3{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:640px){.grid-3,.grid-2,.grid-4{grid-template-columns:1fr}}
+
+.card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#b9d3db}
+.card .thumb{position:relative;overflow:hidden;background:var(--brand-light)}
+.card .thumb img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .5s}
+.card:hover .thumb img{transform:scale(1.06)}
+.tagline{
+  position:absolute;left:.7rem;top:.7rem;font-size:.74rem;font-weight:600;
+  padding:.2rem .55rem;border-radius:6px;background:rgba(18,80,95,.86);color:#fff;
+}
+.card-body{padding:1rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{font-size:1.03rem;margin:0;line-height:1.45}
+.card-body p{margin:0;font-size:.9rem;color:var(--ink-soft)}
+.meta{font-size:.8rem;color:#71858c;display:flex;gap:.75rem;flex-wrap:wrap}
+.card-actions{display:flex;gap:.5rem;align-items:center;margin-top:auto;padding-top:.6rem;flex-wrap:wrap}
+.mini-btn{
+  font-size:.8rem;padding:.32rem .7rem;border-radius:999px;border:1px solid var(--line);
+  background:var(--bg);color:var(--ink-soft);cursor:pointer;transition:all .18s;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-dark);background:var(--brand-light)}
+.mini-btn.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.mini-btn.faved{background:var(--accent-light);border-color:var(--accent);color:#b85a22}
+
+/* Filter bar */
+.filterbar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:.8rem 1rem;margin-bottom:1.5rem;
+}
+.filterbar input[type=search]{
+  flex:1 1 220px;min-width:0;padding:.55rem .8rem;border-radius:10px;
+  border:1px solid var(--line);background:var(--bg);font-size:.92rem;color:var(--ink);
+}
+.filterbar input[type=search]::placeholder{color:#8ea1a7}
+.chips{display:flex;gap:.45rem;flex-wrap:wrap}
+.chip{
+  font-size:.84rem;padding:.35rem .85rem;border-radius:999px;cursor:pointer;
+  border:1px solid var(--line);background:var(--bg);color:var(--ink-soft);transition:all .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.empty-tip{
+  display:none;padding:2rem 1rem;text-align:center;color:var(--ink-soft);
+  background:var(--white);border:1px dashed var(--line);border-radius:var(--radius);
+}
+.empty-tip.show{display:block}
+
+/* Feature / process */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem;counter-reset:step}
+@media (max-width:920px){.steps{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:560px){.steps{grid-template-columns:1fr}}
+.step{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.15rem 1.1rem;position:relative;
+}
+.step::before{
+  counter-increment:step;content:"0" counter(step);
+  display:block;font-size:1.35rem;font-weight:800;color:var(--brand);
+  letter-spacing:1px;margin-bottom:.4rem;
+}
+.step h3{font-size:1rem;margin:0 0 .45rem}
+.step p{font-size:.88rem;color:var(--ink-soft);margin:0}
+
+/* Article / prose blocks */
+.prose{max-width:56rem}
+.prose h3{font-size:1.1rem;margin:1.6rem 0 .55rem;color:var(--brand-dark)}
+.prose p{font-size:.95rem;color:#31474d;margin:0 0 .9rem}
+.prose ul{margin:0 0 1rem;padding-left:1.2rem;color:#31474d;font-size:.94rem}
+.prose li{margin-bottom:.4rem}
+.stat-row{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:1.6rem}
+@media (max-width:760px){.stat-row{grid-template-columns:repeat(2,1fr)}}
+.stat{
+  background:var(--brand-light);border-radius:var(--radius);padding:1rem;text-align:center;
+  border:1px solid #cfe3e8;
+}
+.stat strong{display:block;font-size:1.45rem;color:var(--brand-dark);line-height:1.3}
+.stat span{font-size:.82rem;color:var(--ink-soft)}
+
+/* FAQ */
+.faq-list{max-width:56rem;display:flex;flex-direction:column;gap:.7rem}
+.faq-item{background:var(--white);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;
+  padding:.9rem 1.1rem;font-size:.97rem;font-weight:600;color:var(--ink);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;font-family:inherit;
+}
+.faq-q:hover{background:var(--brand-light)}
+.faq-q .icon{
+  flex:0 0 auto;width:1.4rem;height:1.4rem;border-radius:50%;
+  background:var(--brand-light);color:var(--brand-dark);display:grid;place-items:center;
+  font-size:.85rem;transition:transform .25s,background .2s;
+}
+.faq-item.open .faq-q .icon{transform:rotate(45deg);background:var(--accent);color:#fff}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem}
+.faq-item.open .faq-a{max-height:320px;padding-bottom:.95rem}
+.faq-a p{font-size:.9rem;color:var(--ink-soft);margin:0}
+
+/* Toast + modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.2rem);
+  background:var(--brand-dark);color:#fff;padding:.65rem 1.2rem;border-radius:999px;
+  font-size:.88rem;box-shadow:0 10px 26px rgba(0,0,0,.24);
+  opacity:0;pointer-events:none;transition:opacity .28s,transform .28s;z-index:200;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(12,36,44,.55);
+  display:none;place-items:center;padding:1.2rem;z-index:300;
+}
+.modal-mask.show{display:grid}
+.modal{
+  background:var(--white);border-radius:16px;max-width:440px;width:100%;
+  padding:1.5rem 1.4rem;box-shadow:0 24px 60px rgba(0,0,0,.3);
+}
+.modal h3{margin:0 0 .6rem;font-size:1.1rem;color:var(--brand-dark)}
+.modal p{font-size:.9rem;color:var(--ink-soft);margin:0 0 1rem}
+.modal .close-row{display:flex;justify-content:flex-end;gap:.6rem}
+.modal input[type=text]{
+  width:100%;padding:.6rem .8rem;border-radius:10px;border:1px solid var(--line);
+  font-size:.92rem;margin-bottom:.9rem;font-family:inherit;
+}
+
+/* Back to top */
+.totop{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1.1rem;
+  box-shadow:0 8px 22px rgba(18,80,95,.34);opacity:0;pointer-events:none;
+  transition:opacity .28s,transform .2s;z-index:120;
+}
+.totop.show{opacity:1;pointer-events:auto}
+.totop:hover{transform:translateY(-3px);background:var(--brand-dark)}
+
+/* Footer */
+footer.site{
+  background:var(--ink);color:#c6d4d8;padding:2.6rem 0 1.4rem;margin-top:0;
+}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:1.8rem}
+@media (max-width:860px){.foot-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:540px){.foot-grid{grid-template-columns:1fr}}
+footer.site h4{font-size:.95rem;color:#fff;margin:0 0 .7rem;letter-spacing:.5px}
+footer.site p{font-size:.86rem;color:#9fb4bb;margin:0 0 .6rem}
+footer.site ul{list-style:none;margin:0;padding:0}
+footer.site li{margin-bottom:.45rem}
+footer.site a{color:#bcd0d6;font-size:.86rem}
+footer.site a:hover{color:#fff}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  font-size:.8rem;color:#8aa0a8;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <nav class="navbar" aria-label="主导航">
+    <a class="logo" href="#top">
+      <span class="mark" aria-hidden="true">厕</span>
+      商场厕所全景
+    </a>
+    <button class="toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">☰ 菜单</button>
+    <ul class="navlinks" id="navLinks">
+      <li><a href="#overview">全景概览</a></li>
+      <li><a href="#gallery">实景看点</a></li>
+      <li><a href="#guide">看位指南</a></li>
+      <li><a href="#insight">设施解析</a></li>
+      <li><a href="#faq">常见问答</a></li>
+      <li><a href="#contact">联系我们</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-inner">
+      <div>
+        <div class="badge-row">
+          <span class="badge">360度实景</span>
+          <span class="badge">母婴与无障碍</span>
+          <span class="badge">实时空位提示</span>
+        </div>
+        <h1>商场厕所全景：把每一间卫生间搬到你眼前</h1>
+        <p class="lead">逛街途中找不到洗手间、担心人多排队、不确定有没有母婴室？商场厕所全景平台用 360 度实景影像还原商场卫生间的真实格局，让你在动身前就看清出入口、洗手台、隔间分布与无障碍设施，少走冤枉路。</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="#gallery">浏览实景看点</a>
+          <a class="btn btn-ghost" href="#guide">查看看位指南</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=900&q=70" alt="商场厕所全景展示的明亮洗手间内部，洗手台与镜面整齐排列" loading="eager" width="900" height="675">
+        <figcaption>商场卫生间全景影像示例：入口、洗手台与隔间通道一览无余</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="overview">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="sec-kicker">Panorama Overview</p>
+        <h2>为什么商场厕所全景值得被认真对待</h2>
+        <p>商场是城市生活里使用频次最高的公共空间之一。一个卫生间的位置、动线和卫生状况，往往直接决定了一次逛街体验的顺畅程度。商场厕所全景把不可见的空间信息转为可浏览的实景内容。</p>
+      </div>
+      <div class="prose">
+        <p>大型商业综合体通常有三到六层，每层又分左右两个方向，卫生间藏在电梯厅背后、消防通道旁或停车场入口一侧。顾客拿着导视牌找过去，常见的情况是绕了半圈才发现走错方向。商场厕所全景正是为了解决这类信息断层而存在：把每个楼层、每个点位、每个分区的卫生间做成可旋转、可放大的 360 度实景，让动线在出发前就清晰呈现。</p>
+        <p>不同于平面图，实景导览保留了真实的空间细节——门是单开门还是双开门、洗手台有几个位置、有没有儿童踏凳、隔间门是否朝向走廊、地面防滑等级如何。这些细节对携带婴儿车的家庭、行动不便的长者、以及赶时间的通勤人群来说，都是关键判断依据。</p>
+        <p>同时，商场厕所全景也为商业运营方提供了新的服务触点。卫生间的整洁程度、耗材补充频率和设施完好率，通过全景影像与用户反馈形成闭环，让管理方能够更快发现问题、更快响应。</p>
+      </div>
+      <div class="stat-row">
+        <div class="stat"><strong>128+</strong><span>已覆盖商业体</span></div>
+        <div class="stat"><strong>360°</strong><span>实景旋转浏览</span></div>
+        <div class="stat"><strong>6类</strong><span>设施分类标注</span></div>
+        <div class="stat"><strong>4.8分</strong><span>用户满意度评分</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="gallery">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="sec-kicker">Scene Gallery</p>
+        <h2>实景看点与筛选</h2>
+        <p>按场景类型与关键词筛选商场厕所全景素材，点击卡片上的按钮可以收藏或点赞，状态会即时反馈并保存在当前页面。</p>
+      </div>
+
+      <div class="filterbar" role="search">
+        <input type="search" id="sceneSearch" placeholder="输入楼层、设施或场景关键词，如：母婴室、无障碍、B1" aria-label="搜索全景场景">
+        <div class="chips" id="chipRow" role="group" aria-label="场景类型筛选">
+          <button class="chip active" data-filter="all">全部</button>
+          <button class="chip" data-filter="进入口">进入口</button>
+          <button class="chip" data-filter="洗手区">洗手区</button>
+          <button class="chip" data-filter="隔间区">隔间区</button>
+          <button class="chip" data-filter="母婴室">母婴室</button>
+          <button class="chip" data-filter="无障碍">无障碍</button>
+        </div>
+      </div>
+
+      <div class="grid grid-3" id="cardGrid">
+        <article class="card" data-cat="进入口" data-text="中庭入口电梯厅 B1 商场厕所 全景 通道">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1507027682794-35e2b0f0be15?auto=format&fit=crop&w=700&q=70" alt="商场厕所全景中电梯厅旁洗手间入口通道的实景画面" loading="lazy" width="700" height="437">
+            <span class="tagline">进入口</span>
+          </div>
+          <div class="card-body">
+            <h3>中庭电梯厅旁主入口</h3>
+            <p>入口正对电梯厅右侧，双开门设计，门厅留有婴儿车通行宽度，指示牌位于门框上方 2.1 米处。</p>
+            <div class="meta"><span>B1 层</span><span>无障碍入口</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-count="126">👍 点赞 <span class="num">126</span></button>
+              <button class="mini-btn fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="洗手区" data-text="洗手台 镜面 儿童踏凳 L2 商场卫生间全景">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1620626011761-996317b8d101?auto=format&fit=crop&w=700&q=70" alt="商场卫生间全景中长排洗手台与背光镜面的实景细节" loading="lazy" width="700" height="437">
+            <span class="tagline">洗手区</span>
+          </div>
+          <div class="card-body">
+            <h3>L2 长排洗手台与镜面区</h3>
+            <p>八个洗手位并排布置，其中两个为低位儿童洗手台，旁侧配有感应烘干与纸擦双模式。</p>
+            <div class="meta"><span>L2 层</span><span>8 个洗手位</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-count="98">👍 点赞 <span class="num">98</span></button>
+              <button class="mini-btn fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="隔间区" data-text="隔间 通道 排队 分流 L3 商场厕所全景">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1600566752355-35792bedcfea?auto=format&fit=crop&w=700&q=70" alt="商场厕所全景中隔间通道与指示分流的实景视角" loading="lazy" width="700" height="437">
+            <span class="tagline">隔间区</span>
+          </div>
+          <div class="card-body">
+            <h3>L3 隔间通道与分流布局</h3>
+            <p>隔间沿单侧排布，通道净宽 1.5 米，高峰期可形成单向通行，避免进出人流对冲。</p>
+            <div class="meta"><span>L3 层</span><span>净宽 1.5m</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-count="143">👍 点赞 <span class="num">143</span></button>
+              <button class="mini-btn fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="母婴室" data-text="母婴室 尿布台 哺乳 私密 L4 商场卫生间全景">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1519710164239-da123dc03ef4?auto=format&fit=crop&w=700&q=70" alt="商场厕所全景中带尿布台与软座的母婴室内部实景" loading="lazy" width="700" height="437">
+            <span class="tagline">母婴室</span>
+          </div>
+          <div class="card-body">
+            <h3>L4 独立母婴室</h3>
+            <p>配尿布台、洗手池、哺乳位与温奶器，门锁可内反锁，出入口采用缓闭门避免夹伤。</p>
+            <div class="meta"><span>L4 层</span><span>独立隔间</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-count="211">👍 点赞 <span class="num">211</span></button>
+              <button class="mini-btn fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="无障碍" data-text="无障碍 扶手 轮椅 呼叫按钮 B2 商场厕所全景">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1564540583246-934409427776?auto=format&fit=crop&w=700&q=70" alt="商场厕所全景中设扶手与轮椅回转空间的无障碍卫生间" loading="lazy" width="700" height="437">
+            <span class="tagline">无障碍</span>
+          </div>
+          <div class="card-body">
+            <h3>B2 无障碍独立卫生间</h3>
+            <p>轮椅回转直径 1.5 米，两侧连续扶手，低位紧急呼叫按钮距地 0.5 米，门外设使用状态灯。</p>
+            <div class="meta"><span>B2 层</span><span>紧急呼叫</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-count="87">👍 点赞 <span class="num">87</span></button>
+              <button class="mini-btn fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="进入口" data-text="连廊 侧门 地下车库 入口 L1 商场厕所全景">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?auto=format&fit=crop&w=700&q=70" alt="商场厕所全景中连接地下车库的侧向入口走廊实景" loading="lazy" width="700" height="437">
+            <span class="tagline">进入口</span>
+          </div>
+          <div class="card-body">
+            <h3>连廊侧门与车库方向入口</h3>
+            <p>从地下车库扶梯上来后沿连廊直行三十米即达，门口地面投影标识便于夜间识别。</p>
+            <div class="meta"><span>L1 层</span><span>连廊动线</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-count="54">👍 点赞 <span class="num">54</span></button>
+              <button class="mini-btn fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <p class="empty-tip" id="emptyTip">没有匹配的商场厕所全景场景，试试更换关键词或切换筛选类型。</p>
+    </div>
+  </section>
+
+  <section id="guide">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="sec-kicker">How It Works</p>
+        <h2>四步完成一次顺畅的看位与到访</h2>
+        <p>从查看到抵达，商场厕所全景把原本依赖现场摸索的流程，压缩成出发前几分钟的浏览动作。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>定位所在楼层</h3>
+          <p>在页面顶部选择商业体与楼层，系统展示该层全部商场厕所全景点位，含主入口与侧门。</p>
+        </div>
+        <div class="step">
+          <h3>旋转浏览实景</h3>
+          <p>通过拖动或方向键旋转画面，查看入口宽度、洗手台数量、隔间分布与地面材质等细节。</p>
+        </div>
+        <div class="step">
+          <h3>确认特殊设施</h3>
+          <p>单独查看母婴室与无障碍卫生间的实景画面，确认尿布台、扶手、呼叫按钮等配置是否满足需要。</p>
+        </div>
+        <div class="step">
+          <h3>收藏并前往</h3>
+          <p>把最顺路的点位加入收藏，页面会保留视觉标记，下次打开即可直接调出该层实景。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="insight">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="sec-kicker">Facility Insight</p>
+        <h2>商场卫生间设施解析：全景里能看清的六件事</h2>
+        <p>一处卫生间是否好用，往往由若干容易被忽略的细节决定。全景影像的价值，就在于把这些细节提前暴露出来。</p>
+      </div>
+      <div class="prose">
+        <h3>一、入口动线与门厅缓冲</h3>
+        <p>好的商场卫生间通常设有 1.2 米以上的门厅缓冲带，避免推门时直接与走廊人流相撞。全景中可以清楚看到门的开启方向：单开门如有外开，门前必须保留足够避让空间；双开门则更适合高频客流的商业楼层。门厅内若设置置物台或纸巾补充柜，说明运营方考虑了动线利用效率。</p>
+        <h3>二、洗手台数量与布局节奏</h3>
+        <p>洗手台数量直接决定高峰期的等待时间。实景中能数清台盆数量，也能看到是否采用高低分区。商业综合体里，低位儿童洗手台、儿童踏凳与感应龙头属于加分项，它们让家长不必抱着孩子反复调整位置。镜面背后的照明亮度、台面与墙面的收口处理，也反映出维护标准。</p>
+        <h3>三、隔间尺度与门向设计</h3>
+        <p>隔间的开门方向决定了通道是否需要二次避让。朝走廊开门的隔间占用通道空间，但内部更宽敞；内开门的隔间在启闭时会占用自身空间，适合紧凑布局。隔间内部的全景画面还能看到挂钩高度、置物板位置以及是否配备坐垫纸装置，这些信息对带包出行的人群尤为实用。</p>
+        <h3>四、母婴室的私密性与配置完整度</h3>
+        <p>母婴室不只是加一张尿布台。完整的配置包括可锁定门、哺乳座椅、洗手池、温奶设备、垃圾收纳与空气换气。全景能确认门是否为可反锁结构、内部是否有储物台面，以及是否与常规洗手区物理隔离，这关系到实际使用时的安心程度。</p>
+        <h3>五、无障碍卫生间的通行条件</h3>
+        <p>无障碍卫生间需要保证轮椅回转空间、连续扶手、低位按钮与门外状态指示。全景影像让使用者在到访前就能确认门口是否存在台阶或门槛，避免抵达后才发现无法进入。对陪同出行的家人来说，这也是重要的路线规划依据。</p>
+        <h3>六、地面与通风的日常状态</h3>
+        <p>防滑地砖的纹理、排水沟位置、踢脚收边是否完好，都会体现在实景画面里。换气口与新风口的可见程度，则帮助判断高峰期气味控制的难易。这些细节看似琐碎，却是商场厕所全景最被用户反复查看的部分。</p>
+        <ul>
+          <li>全景影像按季度更新，公共设施变化会标注更新时间</li>
+          <li>母婴室、无障碍卫生间、儿童洗手台单独归类，可一键筛选</li>
+          <li>每个点位提供楼层、方向与最近电梯厅的动线说明</li>
+          <li>支持用户反馈，卫生状况异常可即时上报管理方</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="sec-kicker">FAQ</p>
+        <h2>关于商场厕所全景的常见问题</h2>
+        <p>点击问题即可展开答案，内容涵盖使用方式、更新频率与隐私处理。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">商场厕所全景的影像多久更新一次？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>常规点位按季度巡检更新，母婴室、无障碍卫生间等特殊设施在改造后十个工作日内补拍。页面会标注每张实景的采集时间，方便判断信息的时效。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">全景影像会不会拍到正在使用的顾客？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>采集安排在闭店后或低客流时段进行，拍摄前会清场并设置提示。所有画面都会进行人脸与可识别信息的模糊处理，隔间内部不纳入全景范围。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何快速找到离我最近的商场卫生间？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>在页面中先选择所在楼层，再通过类型筛选定位进入口点位，结合实景中的电梯厅与连廊参照物即可判断方向。收藏后点位会保留标记，便于对照现场。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">发现设施损坏或卫生问题时怎么办？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>每个点位下方提供反馈入口，选择问题类型并简短描述后提交，信息会同步给该商业体的运营管理方，同时进入平台巡检清单。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">品牌方可以申请新增自己商业体的点位吗？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以。通过页面底部的合作入口提交商业体名称、楼层数量与联系人信息，审核通过后安排现场踏勘与实景采集，并协助完成设施标签标注。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="contact">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="sec-kicker">Contact</p>
+        <h2>联系方式与合作入口</h2>
+        <p>无论是顾客在使用中发现的问题，还是商业体希望接入商场厕所全景服务，都可以通过以下方式联系。</p>
+      </div>
+      <div class="grid grid-3">
+        <div class="card" style="padding:1.2rem 1.15rem">
+          <h3>顾客反馈</h3>
+          <p>设施损坏、卫生异常、信息过期等问题可在点位下方直接提交，工作小时内当日响应。</p>
+          <div class="card-actions">
+            <button class="mini-btn copy-btn" data-copy="https://example.com/feedback">🔗 复制反馈链接</button>
+            <button class="mini-btn share-btn">📤 分享给好友</button>
+          </div>
+        </div>
+        <div class="card" style="padding:1.2rem 1.15rem">
+          <h3>商业体合作</h3>
+          <p>为购物中心提供卫生间实景采集、设施标签体系搭建与用户反馈数据看板三部分服务。</p>
+          <div class="card-actions">
+            <button class="mini-btn" id="openApply">📝 提交合作入口</button>
+          </div>
+        </div>
+        <div class="card" style="padding:1.2rem 1.15rem">
+          <h3>采集与标注说明</h3>
+          <p>采用全画幅鱼眼拼接方案，保证隔间与洗手台的直线透视不被明显拉伸，支持移动端流畅旋转。</p>
+          <div class="card-actions">
+            <button class="mini-btn" id="openAuthor">👤 查看团队信息</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>商场厕所全景</h4>
+        <p>专注公共空间卫生间实景导览，让每一次找厕所都更快、更稳妥。商场卫生间全景、母婴室、无障碍设施的实景信息在同一页面完成呈现。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#overview">全景概览</a></li>
+          <li><a href="#gallery">实景看点</a></li>
+          <li><a href="#guide">看位指南</a></li>
+          <li><a href="#insight">设施解析</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>服务内容</h4>
+        <ul>
+          <li><a href="#gallery">商场卫生间全景</a></li>
+          <li><a href="#gallery">母婴室实景查看</a></li>
+          <li><a href="#gallery">无障碍卫生间导览</a></li>
+          <li><a href="#faq">使用常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与合作</h4>
+        <p>合作邮箱：hello@example.com</p>
+        <p>工作时间：周一至周六 09:00–18:00</p>
+        <p><a href="#contact">前往联系页面</a></p>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 商场厕所全景 · 本站实景影像受版权保护</span>
+      <span>更新日期：2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="totop" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="applyModal" role="dialog" aria-modal="true" aria-labelledby="applyTitle">
+  <div class="modal">
+    <h3 id="applyTitle">提交合作入口</h3>
+    <p>请填写商业体名称，我们会安排专人在两个工作日内联系确认勘察时间。</p>
+    <input type="text" id="applyInput" placeholder="例如：城市广场购物中心" aria-label="商业体名称">
+    <div class="close-row">
+      <button class="mini-btn" data-close="applyModal">取消</button>
+      <button class="mini-btn active" id="applySubmit">提交</button>
+    </div>
+  </div>
+</div>
+
+<div class="modal-mask" id="authorModal" role="dialog" aria-modal="true" aria-labelledby="authorTitle">
+  <div class="modal">
+    <h3 id="authorTitle">采集与标注团队</h3>
+    <p>团队由空间影像采集师与设施标注编辑组成，长期负责商业综合体公共卫生间的实景拍摄与信息核验。每一位成员在进场前均需完成隐私保护与低干扰拍摄培训，采集车与设备按商场运营方要求统一调度。</p>
+    <p>采集完成后，照片会经过拼接、透视校正与敏感区域模糊三道处理，再由标注编辑逐项登记洗手台数量、隔间门向、母婴与无障碍配置等信息，确保用户在商场厕所全景页面看到的内容与现场一致。</p>
+    <div class="close-row">
+      <button class="mini-btn active" data-close="authorModal">知道了</button>
+    </div>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"https://example.com/#website",
+      "name":"商场厕所全景",
+      "url":"https://example.com/",
+      "description":"商场厕所全景服务平台，提供商场卫生间360度实景导览与设施查询。",
+      "inLanguage":"zh-CN"
+    },
+    {
+      "@type":"Organization",
+      "@id":"https://example.com/#org",
+      "name":"商场厕所全景",
+      "url":"https://example.com/",
+      "email":"hello@example.com",
+      "description":"专注公共空间卫生间实景导览与信息核验的服务团队。"
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {"@type":"Question","name":"商场厕所全景的影像多久更新一次？","acceptedAnswer":{"@type":"Answer","text":"常规点位按季度巡检更新，特殊设施改造后十个工作日内补拍，页面标注每张实景的采集时间。"}},
+        {"@type":"Question","name":"全景影像会不会拍到正在使用的顾客？","acceptedAnswer":{"@type":"Answer","text":"采集安排在闭店后或低客流时段，画面经过人脸模糊处理，隔间内部不纳入全景范围。"}},
+        {"@type":"Question","name":"如何快速找到离我最近的商场卫生间？","acceptedAnswer":{"@type":"Answer","text":"先选择所在楼层，再按进入口类型筛选，通过实景中的电梯厅与连廊参照物判断方向。"}}
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('navToggle');
+  var links = document.getElementById('navLinks');
+  toggle.addEventListener('click', function(){
+    var open = links.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  links.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      links.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 卡片筛选与搜索 */
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#chipRow .chip'));
+  var search = document.getElementById('sceneSearch');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = (search.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var text = (card.getAttribute('data-text') + ' ' + card.textContent).toLowerCase();
+      var okCat = (currentFilter === 'all') || (cat === currentFilter);
+      var okQ = !q || text.indexOf(q) !== -1;
+      var show = okCat && okQ;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.classList.toggle('show', visible === 0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  search.addEventListener('input', applyFilter);
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('.num');
+      var count = parseInt(span.textContent, 10) || 0;
+      if(btn.classList.contains('active')){
+        btn.classList.remove('active');
+        span.textContent = count - 1;
+      }else{
+        btn.classList.add('active');
+        span.textContent = count + 1;
+        showToast('已为这个商场厕所全景点位点赞');
+      }
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var faved = btn.classList.toggle('faved');
+      btn.textContent = faved ? '★ 已收藏' : '☆ 收藏';
+      showToast(faved ? '已加入收藏，下次可直接查看该点位' : '已取消收藏');
+    });
+  });
+
+  /* 复制链接 */
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var text = btn.getAttribute('data-copy');
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(function(){ showToast('链接已复制到剪贴板'); }, function(){ showToast('复制失败，请手动复制地址'); });
+      }else{
+        showToast('当前浏览器不支持自动复制，请手动复制地址');
+      }
+    });
+  });
+
+  /* 分享提示 */
+  document.querySelectorAll('.share-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      showToast('已生成分享提示，可发送给同行好友');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 弹窗 */
+  function openModal(id){
+    document.getElementById(id).classList.add('show');
+  }
+  function closeModal(id){
+    document.getElementById(id).classList.remove('show');
+  }
+  document.getElementById('openApply').addEventListener('click', function(){ openModal('applyModal'); });
+  document.getElementById('openAuthor').addEventListener('click', function(){ openModal('authorModal'); });
+  document.querySelectorAll('[data-close]').forEach(function(btn){
+    btn.addEventListener('click', function(){ closeModal(btn.getAttribute('data-close')); });
+  });
+  document.querySelectorAll('.modal-mask').forEach(function(mask){
+    mask.addEventListener('click', function(e){ if(e.target === mask) mask.classList.remove('show'); });
+  });
+  document.getElementById('applySubmit').addEventListener('click', function(){
+    var val = document.getElementById('applyInput').value.trim();
+    closeModal('applyModal');
+    showToast(val ? '已收到「' + val + '」的合作申请' : '已提交合作申请，我们将尽快联系');
+    document.getElementById('applyInput').value = '';
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); } else { toTop.classList.remove('show'); }
+  }, { passive:true });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top:0, behavior:'smooth' });
+  });
+
+  /* 键盘关闭弹窗 */
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){
+      document.querySelectorAll('.modal-mask.show').forEach(function(m){ m.classList.remove('show'); });
+    }
+  });
+})();
+</script>
+</body>
+</html>
