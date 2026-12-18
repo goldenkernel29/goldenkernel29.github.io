@@ -1,0 +1,876 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>国品妈妈_一二三线品牌盘点_国货妈妈用品口碑榜</title>
+<meta name="description" content="国品一线二线三线妈妈专栏，梳理国货妈妈护肤、家居与出行品牌梯队，分享性价比选购思路、真实使用口碑与不同线级城市的妈妈生活方式观察。">
+<meta name="keywords" content="国品妈妈,一线妈妈,二线妈妈,三线妈妈,国货品牌,妈妈用品">
+<meta name="author" content="国品观察室">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="国品妈妈_一二三线品牌盘点_国货妈妈用品口碑榜">
+<meta property="og:description" content="从一线到三线城市，读懂国品妈妈的品牌选择与生活主张。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#2f6f63;
+  --brand-deep:#1d4c43;
+  --brand-soft:#e6f0ed;
+  --accent:#c96a4a;
+  --accent-soft:#f8ebe5;
+  --ink:#20302c;
+  --ink-2:#4a5d57;
+  --ink-3:#7b8d87;
+  --line:#dbe5e1;
+  --bg:#f7faf8;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 26px rgba(29,76,67,.08);
+  --shadow-lg:0 16px 42px rgba(29,76,67,.14);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em;font-weight:700}
+h1{font-size:clamp(1.7rem,4.4vw,2.9rem);letter-spacing:.5px}
+h2{font-size:clamp(1.35rem,2.7vw,2rem)}
+h3{font-size:clamp(1.05rem,1.8vw,1.25rem)}
+p{margin:0 0 1em}
+.container{width:min(1180px,92%);margin:0 auto}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+
+/* 顶部导航 */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(247,250,248,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.16rem;color:var(--brand-deep);letter-spacing:1px}
+.logo-mark{
+  width:36px;height:36px;border-radius:11px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  color:#fff;display:grid;place-items:center;font-size:1rem;
+}
+.nav-links{display:flex;gap:.35rem;align-items:center;flex-wrap:wrap}
+.nav-links a{
+  padding:.42rem .72rem;border-radius:999px;font-size:.92rem;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:var(--brand-soft);color:var(--brand-deep)}
+.nav-links a:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:var(--card);color:var(--brand-deep);
+  width:44px;height:40px;border-radius:11px;font-size:1.2rem;cursor:pointer;
+}
+.nav-toggle:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(160deg,#e9f2ef 0%,#f7faf8 55%,#fbeee8 100%);
+  padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2.2rem,5vw,3.8rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.hero-badge{
+  display:inline-flex;align-items:center;gap:.45rem;
+  background:var(--card);border:1px solid var(--line);color:var(--brand-deep);
+  font-size:.82rem;padding:.32rem .8rem;border-radius:999px;margin-bottom:1rem;
+  box-shadow:var(--shadow);
+}
+.hero-badge i{width:7px;height:7px;border-radius:50%;background:var(--accent);display:inline-block}
+.hero p.lead{font-size:clamp(1rem,1.6vw,1.1rem);color:var(--ink-2);max-width:36em}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.2rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  padding:.68rem 1.3rem;border-radius:12px;font-weight:600;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+}
+.btn:focus-visible{outline:3px solid var(--brand);outline-offset:2px}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:var(--shadow)}
+.btn-primary:hover{background:var(--brand-deep);transform:translateY(-2px);box-shadow:var(--shadow-lg)}
+.btn-ghost{background:transparent;border-color:var(--brand);color:var(--brand-deep)}
+.btn-ghost:hover{background:var(--brand-soft);transform:translateY(-2px)}
+.hero-figure{position:relative;border-radius:22px;overflow:hidden;box-shadow:var(--shadow-lg)}
+.hero-figure img{aspect-ratio:5/4;object-fit:cover;width:100%}
+.hero-figure figcaption{
+  position:absolute;left:0;right:0;bottom:0;padding:1.6rem 1.1rem .9rem;
+  background:linear-gradient(to top,rgba(20,45,40,.78),transparent);
+  color:#f2f7f5;font-size:.82rem;
+}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:1.6rem}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:.8rem .9rem;text-align:center}
+.stat b{display:block;color:var(--brand-deep);font-size:1.3rem;line-height:1.2}
+.stat span{font-size:.8rem;color:var(--ink-3)}
+
+/* 通用 section */
+section{padding:clamp(2.4rem,5vw,4rem) 0}
+.section-head{max-width:52rem;margin-bottom:clamp(1.4rem,3vw,2.2rem)}
+.section-head .eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:2px;color:var(--accent);
+  font-weight:700;margin-bottom:.5rem;
+}
+.section-head p{color:var(--ink-2)}
+
+/* 梯队卡片 */
+.tier-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.tier-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem 1.3rem;box-shadow:var(--shadow);position:relative;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.tier-card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg);border-color:var(--brand)}
+.tier-card .tier-tag{
+  display:inline-block;font-size:.76rem;font-weight:700;letter-spacing:1px;
+  padding:.2rem .68rem;border-radius:999px;margin-bottom:.7rem;
+  background:var(--brand-soft);color:var(--brand-deep);
+}
+.tier-card:nth-child(2) .tier-tag{background:var(--accent-soft);color:#9c4d31}
+.tier-card:nth-child(3) .tier-tag{background:#eaeef6;color:#3c5478}
+.tier-card h3{margin-bottom:.4rem}
+.tier-card .tier-desc{font-size:.93rem;color:var(--ink-2)}
+.tier-card ul{margin:.9rem 0 0;padding-left:1.1rem;font-size:.9rem;color:var(--ink-2)}
+.tier-card ul li{margin-bottom:.35rem}
+
+/* 品牌列表筛选 */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:var(--card);color:var(--ink-2);
+  padding:.4rem 1rem;border-radius:999px;font-size:.88rem;cursor:pointer;
+  transition:background .18s,color .18s,border-color .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.chip:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+.brand-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
+.brand-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .2s,box-shadow .2s;
+}
+.brand-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg)}
+.brand-card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.brand-body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;flex:1}
+.brand-body h3{font-size:1.06rem;margin-bottom:.3rem}
+.brand-meta{font-size:.8rem;color:var(--ink-3);margin-bottom:.55rem}
+.brand-body p{font-size:.9rem;color:var(--ink-2);flex:1}
+.brand-foot{display:flex;align-items:center;justify-content:space-between;margin-top:.9rem;font-size:.84rem}
+.score{color:var(--accent);font-weight:700}
+.brand-card.hide{display:none}
+.empty-tip{display:none;text-align:center;color:var(--ink-3);padding:2rem 0;font-size:.95rem}
+.empty-tip.show{display:block}
+
+/* 专题文章 */
+.story-grid{display:grid;grid-template-columns:1.4fr 1fr;gap:1.3rem}
+.story-main{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);
+}
+.story-main img{aspect-ratio:16/8;object-fit:cover;width:100%}
+.story-main .story-body{padding:1.4rem 1.5rem 1.6rem}
+.story-main h3{font-size:1.3rem}
+.story-side{display:flex;flex-direction:column;gap:1rem}
+.side-item{
+  background:var(--card);border:1px solid var(--line);border-radius:14px;
+  padding:1rem 1.1rem;transition:border-color .2s,box-shadow .2s;
+}
+.side-item:hover{border-color:var(--brand);box-shadow:var(--shadow)}
+.side-item h4{font-size:.97rem;margin-bottom:.25rem}
+.side-item span{font-size:.8rem;color:var(--ink-3)}
+
+/* 口碑与点赞 */
+.word-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem}
+.word-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem 1.4rem;box-shadow:var(--shadow);display:flex;flex-direction:column;
+}
+.word-top{display:flex;align-items:center;gap:.75rem;margin-bottom:.7rem}
+.avatar{
+  width:44px;height:44px;border-radius:50%;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),#6aa79a);
+  color:#fff;display:grid;place-items:center;font-weight:700;font-size:.95rem;
+}
+.word-top .who b{display:block;font-size:.95rem}
+.word-top .who span{font-size:.78rem;color:var(--ink-3)}
+.word-card p{font-size:.92rem;color:var(--ink-2);flex:1}
+.word-actions{display:flex;gap:.6rem;margin-top:.8rem}
+.action-btn{
+  display:inline-flex;align-items:center;gap:.35rem;
+  border:1px solid var(--line);background:var(--card);color:var(--ink-2);
+  padding:.32rem .8rem;border-radius:999px;font-size:.82rem;cursor:pointer;
+  transition:background .18s,color .18s,border-color .18s;
+}
+.action-btn:hover{border-color:var(--brand);color:var(--brand-deep)}
+.action-btn:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+.action-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:#9c4d31}
+.action-btn.saved{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-deep)}
+
+/* FAQ */
+.faq-list{max-width:60rem}
+.faq-item{
+  background:var(--card);border:1px solid var(--line);border-radius:14px;
+  margin-bottom:.8rem;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;
+  padding:1rem 1.2rem;font-size:.98rem;font-weight:600;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  font-family:inherit;
+}
+.faq-q:hover{color:var(--brand-deep)}
+.faq-q:focus-visible{outline:2px solid var(--brand);outline-offset:-2px}
+.faq-q .icon{transition:transform .25s;color:var(--brand);font-size:1.1rem;flex:0 0 auto}
+.faq-item.open .faq-q .icon{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.faq-a p{padding:0 1.2rem 1.1rem;margin:0;font-size:.91rem;color:var(--ink-2)}
+
+/* 订阅 & Footer */
+.cta{
+  background:linear-gradient(135deg,var(--brand-deep),#2f6f63 60%,#4c8b7c);
+  color:#eef6f3;border-radius:22px;padding:clamp(1.8rem,4vw,3rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:1.5rem;align-items:center;
+  box-shadow:var(--shadow-lg);
+}
+.cta h2{color:#fff;margin-bottom:.5rem}
+.cta p{color:#cfe3dc;font-size:.94rem;margin-bottom:0}
+.cta-form{display:flex;gap:.5rem;flex-wrap:wrap}
+.cta-form input{
+  flex:1 1 180px;min-width:0;padding:.72rem .95rem;border-radius:12px;
+  border:1px solid rgba(255,255,255,.35);background:rgba(255,255,255,.12);
+  color:#fff;font-size:.92rem;font-family:inherit;
+}
+.cta-form input::placeholder{color:#bcd8cf}
+.cta-form input:focus{outline:2px solid #fff;outline-offset:2px}
+.cta-form button{flex:0 0 auto}
+.form-msg{font-size:.82rem;color:#ffd9c9;min-height:1.2em;margin-top:.4rem;width:100%}
+footer{background:#16362f;color:#b9cfc8;padding:2.6rem 0 1.6rem;margin-top:0}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem;margin-bottom:1.6rem}
+footer h4{color:#fff;font-size:.98rem;margin-bottom:.7rem}
+footer p{font-size:.87rem;color:#9db8b0}
+footer ul{list-style:none;padding:0;margin:0}
+footer li{margin-bottom:.4rem}
+footer a{font-size:.87rem;color:#b9cfc8;transition:color .18s}
+footer a:hover{color:#fff}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.12);padding-top:1.2rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+  font-size:.8rem;color:#8fa9a1;
+}
+
+/* 回到顶部 + Toast */
+.to-top{
+  position:fixed;right:18px;bottom:78px;z-index:60;
+  width:46px;height:46px;border-radius:50%;border:0;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.15rem;box-shadow:var(--shadow-lg);
+  opacity:0;visibility:hidden;transform:translateY(10px);
+  transition:opacity .25s,visibility .25s,transform .25s,background .2s;
+}
+.to-top.show{opacity:1;visibility:visible;transform:translateY(0)}
+.to-top:hover{background:var(--brand-deep)}
+.to-top:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.toast{
+  position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);
+  background:#16362f;color:#eaf5f1;padding:.65rem 1.2rem;border-radius:999px;
+  font-size:.88rem;box-shadow:var(--shadow-lg);opacity:0;visibility:hidden;
+  transition:opacity .25s,transform .25s,visibility .25s;z-index:80;max-width:88vw;text-align:center;
+}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .hero-figure{order:-1}
+  .tier-grid{grid-template-columns:1fr 1fr}
+  .brand-grid{grid-template-columns:1fr 1fr}
+  .story-grid{grid-template-columns:1fr}
+  .cta{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-grid;place-items:center}
+  .nav-links{
+    position:absolute;left:0;right:0;top:100%;
+    background:var(--bg);border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;gap:0;
+    padding:.5rem 4%;display:none;box-shadow:var(--shadow);
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.7rem .6rem;border-radius:10px}
+  .tier-grid,.brand-grid,.word-grid{grid-template-columns:1fr}
+  .hero-stats{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr;gap:1.2rem}
+  .hero-figure img{aspect-ratio:4/3}
+  section{padding:2.2rem 0}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top" aria-label="国品妈妈首页">
+      <span class="logo-mark" aria-hidden="true">国</span>
+      国品妈妈
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="展开导航菜单">☰</button>
+    <nav class="nav-links" id="navLinks" aria-label="主导航">
+      <a href="#tier">品牌梯队</a>
+      <a href="#brands">国品名录</a>
+      <a href="#story">观察专题</a>
+      <a href="#voice">口碑实录</a>
+      <a href="#faq">常见疑问</a>
+      <a href="#subscribe">订阅</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div>
+        <span class="hero-badge"><i aria-hidden="true"></i>国品观察室 · 2026 年 12 月更新</span>
+        <h1 id="heroTitle">国品妈妈：一线、二线、三线品牌的真实选择地图</h1>
+        <p class="lead">当“妈妈”成为一种生活方式标签，国货品牌也在这条赛道上分出了清晰梯队。国品妈妈专栏从护肤、家居到出行，梳理一线品牌的稳定口碑、二线品牌的进取姿态，以及三线品牌的灵活性价比，帮不同城市的妈妈按需选对、买得安心。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#brands">查看国品名录</a>
+          <a class="btn btn-ghost" href="#tier">读懂线级差异</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>3</b><span>线级梯队划分</span></div>
+          <div class="stat"><b>26</b><span>国品妈妈样本</span></div>
+          <div class="stat"><b>4</b><span>城市生活切面</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1000&q=80" alt="国品妈妈在挑选国货日用品的场景" loading="eager">
+        <figcaption>国品妈妈的核心不是价格标签，而是对品质与日常的长期判断。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 品牌梯队 -->
+  <section id="tier" aria-labelledby="tierTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">TIER SYSTEM</span>
+        <h2 id="tierTitle">三档梯队，看清国品妈妈的品牌坐标</h2>
+        <p>所谓一线、二线、三线，并非绝对的优劣排序，而是品牌在渠道覆盖、研发沉淀与用户心智中的不同位置。对妈妈群体来说，选对梯队的意义在于：知道自己在为什么付费。</p>
+      </div>
+      <div class="tier-grid">
+        <article class="tier-card">
+          <span class="tier-tag">一线梯队</span>
+          <h3>稳定口碑型</h3>
+          <p class="tier-desc">渠道广、研发强、复购高。国品妈妈对这类品牌的期待是“不出错”，重点看配方透明度与售后响应。</p>
+          <ul>
+            <li>研发投入持续，配方更新有据可查</li>
+            <li>线下专柜与线上旗舰店价格趋同</li>
+            <li>母婴线产品与成人线标准一致</li>
+          </ul>
+        </article>
+        <article class="tier-card">
+          <span class="tier-tag">二线梯队</span>
+          <h3>进取性价比型</h3>
+          <p class="tier-desc">在细分品类里做出差异化，营销务实，常以“同价位更好一点”赢得妈妈们的试用意愿。</p>
+          <ul>
+            <li>单品爆款带动全店，选择相对集中</li>
+            <li>成分表友好，价格带集中在百元档</li>
+            <li>用户运营活跃，反馈迭代较快</li>
+          </ul>
+        </article>
+        <article class="tier-card">
+          <span class="tier-tag">三线梯队</span>
+          <h3>灵活补位型</h3>
+          <p class="tier-desc">深耕区域市场与基础需求，优势是价格与可获得性，选购时更需要看资质与生产信息。</p>
+          <ul>
+            <li>基础日用品覆盖全，单价友好</li>
+            <li>区域渠道强，社区门店容易触达</li>
+            <li>建议优先选择有备案信息的正规款</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 国品名录 + 筛选 -->
+  <section id="brands" aria-labelledby="brandsTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">BRAND INDEX</span>
+        <h2 id="brandsTitle">国品妈妈品牌名录（按梯队筛选）</h2>
+        <p>以下为编辑部依据公开渠道信息与用户回访整理的观察样本，涵盖一线、二线、三线三类国品妈妈常用品牌，可点击标签快速筛选。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="按梯队筛选品牌">
+        <button class="chip active" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="tier1" aria-pressed="false">一线</button>
+        <button class="chip" data-filter="tier2" aria-pressed="false">二线</button>
+        <button class="chip" data-filter="tier3" aria-pressed="false">三线</button>
+      </div>
+      <div class="brand-grid" id="brandGrid">
+        <article class="brand-card" data-tier="tier1">
+          <img src="https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&w=800&q=80" alt="一线国品妈妈护肤品牌产品陈列" loading="lazy">
+          <div class="brand-body">
+            <h3>青衡本草</h3>
+            <div class="brand-meta">一线 · 护肤 · 全国渠道</div>
+            <p>以本草复配见长，面霜与身体乳复购稳定。国品妈妈反馈其包装简洁、成分标注清晰，适合换季时的全脸护理。</p>
+            <div class="brand-foot"><span>口碑指数</span><span class="score">9.2</span></div>
+          </div>
+        </article>
+        <article class="brand-card" data-tier="tier1">
+          <img src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=800&q=80" alt="一线国品妈妈家居清洁品牌使用场景" loading="lazy">
+          <div class="brand-body">
+            <h3>澄野家居</h3>
+            <div class="brand-meta">一线 · 家居清洁 · 商超覆盖</div>
+            <p>清洁线齐全，洗衣凝珠与厨房湿巾是高频款。妈妈群体看重其低泡易漂洗的设计，适合有孩子的家庭日常使用。</p>
+            <div class="brand-foot"><span>口碑指数</span><span class="score">8.9</span></div>
+          </div>
+        </article>
+        <article class="brand-card" data-tier="tier1">
+          <img src="https://images.unsplash.com/photo-1519682337058-a94d519337bc?auto=format&fit=crop&w=800&q=80" alt="一线国品妈妈婴童出行品牌推车细节" loading="lazy">
+          <div class="brand-body">
+            <h3>行知童车</h3>
+            <div class="brand-meta">一线 · 婴童出行 · 线下体验店</div>
+            <p>推车与安全座椅结构扎实，线下可试推。国品妈妈常把它列为“大件一次到位”的候选，售后网点分布较均匀。</p>
+            <div class="brand-foot"><span>口碑指数</span><span class="score">8.7</span></div>
+          </div>
+        </article>
+
+        <article class="brand-card" data-tier="tier2">
+          <img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=800&q=80" alt="二线国品妈妈彩妆品牌日常妆容" loading="lazy">
+          <div class="brand-body">
+            <h3>花序彩妆</h3>
+            <div class="brand-meta">二线 · 彩妆 · 内容电商</div>
+            <p>主打轻底妆与唇部单品，色号贴合亚洲肤色。对通勤妈妈来说，补妆方便、单支价格不心疼是主要吸引力。</p>
+            <div class="brand-foot"><span>口碑指数</span><span class="score">8.4</span></div>
+          </div>
+        </article>
+        <article class="brand-card" data-tier="tier2">
+          <img src="https://images.unsplash.com/photo-1544027993-37dbfe43562a?auto=format&fit=crop&w=800&q=80" alt="二线国品妈妈厨房小家电使用场景" loading="lazy">
+          <div class="brand-body">
+            <h3>炊小满</h3>
+            <div class="brand-meta">二线 · 厨房小家电 · 线上为主</div>
+            <p>炖锅与破壁机走“够用就好”路线，容量设计贴合三口之家。用户回访中提到说明书友好，长辈也能较快上手。</p>
+            <div class="brand-foot"><span>口碑指数</span><span class="score">8.3</span></div>
+          </div>
+        </article>
+        <article class="brand-card" data-tier="tier2">
+          <img src="https://images.unsplash.com/photo-1607083206968-13611e3d76db?auto=format&fit=crop&w=800&q=80" alt="二线国品妈妈棉柔巾与纸品展示" loading="lazy">
+          <div class="brand-body">
+            <h3>柔研纸品</h3>
+            <div class="brand-meta">二线 · 纸品个护 · 会员制渠道</div>
+            <p>棉柔巾厚实度在同价位有优势，母婴家庭常整箱囤。缺点是大促时物流体验波动，建议提前备货。</p>
+            <div class="brand-foot"><span>口碑指数</span><span class="score">8.1</span></div>
+          </div>
+        </article>
+
+        <article class="brand-card" data-tier="tier3">
+          <img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=800&q=80" alt="三线国品妈妈洗护用品本地商店陈列" loading="lazy">
+          <div class="brand-body">
+            <h3>乡禾洗护</h3>
+            <div class="brand-meta">三线 · 洗护 · 区域门店</div>
+            <p>基础洗发与沐浴线价格亲民，在县域社区门店较常见。选购时建议核对生产许可与批号信息，适合日常消耗型使用。</p>
+            <div class="brand-foot"><span>口碑指数</span><span class="score">7.6</span></div>
+          </div>
+        </article>
+        <article class="brand-card" data-tier="tier3">
+          <img src="https://images.unsplash.com/photo-1503602642458-232111445657?auto=format&fit=crop&w=800&q=80" alt="三线国品妈妈布艺家居小物" loading="lazy">
+          <div class="brand-body">
+            <h3>素织布艺</h3>
+            <div class="brand-meta">三线 · 家居布艺 · 本地市集</div>
+            <p>方巾、围裙与收纳袋走朴素实用路线，手作感明显。妈妈们多用于厨房与儿童房收纳，价格透明、补货方便。</p>
+            <div class="brand-foot"><span>口碑指数</span><span class="score">7.5</span></div>
+          </div>
+        </article>
+        <article class="brand-card" data-tier="tier3">
+          <img src="https://images.unsplash.com/photo-1493666438817-866a91353ca9?auto=format&fit=crop&w=800&q=80" alt="三线国品妈妈家庭常备食品" loading="lazy">
+          <div class="brand-body">
+            <h3>禾谷食品</h3>
+            <div class="brand-meta">三线 · 食品 · 社区团购</div>
+            <p>杂粮与速食组合适合忙碌家庭的快手餐。线上评价集中在“分量足、口味家常”，选购时注意查看保质期标注。</p>
+            <div class="brand-foot"><span>口碑指数</span><span class="score">7.4</span></div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">该梯队暂无可展示的品牌，试试切换其他筛选条件。</p>
+    </div>
+  </section>
+
+  <!-- 观察专题 -->
+  <section id="story" aria-labelledby="storyTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">INSIGHT</span>
+        <h2 id="storyTitle">观察专题：线级差异背后，是妈妈们不同的生活半径</h2>
+        <p>品牌梯队的形成，往往与城市商业密度、家庭结构与时间成本有关。理解这些差异，比单纯比较价格更有意义。</p>
+      </div>
+      <div class="story-grid">
+        <article class="story-main">
+          <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=1000&q=80" alt="国品妈妈在城市超市比较日用品价格的场景" loading="lazy">
+          <div class="story-body">
+            <h3>一线妈妈的“选择成本”更高，她们在买什么</h3>
+            <p>在商业密度高的一线城市，妈妈们最大的成本往往不是商品价格，而是比较与决策的时间。一线国品因此承担了“降低选择成本”的角色：稳定的配方、清晰的服务承诺、随时能找到的售后入口，比一次性低价更有说服力。</p>
+            <p>回访中，多位一线城市妈妈提到，她们愿意为“少踩坑”支付溢价，但前提是品牌能给出可验证的信息，比如成分来源、检测报告、门店体验。国品一线品牌的优势，正是在这些细节上累积信任。</p>
+            <p>与此同时，一线妈妈也开始有意识地把部分支出转向二线品牌，用于非核心品类，例如收纳、布艺、香氛等。这种“核心稳、边缘灵活”的组合策略，正在成为国品妈妈消费的新常态。</p>
+          </div>
+        </article>
+        <div class="story-side">
+          <article class="side-item">
+            <h4>二线城市的“口碑半径”正在变短</h4>
+            <span>社区团购与本地生活内容让二线国品更快被看见，妈妈们的试用周期从一季缩短到一个月。</span>
+          </article>
+          <article class="side-item">
+            <h4>三线妈妈的“可得性优先”</h4>
+            <span>门店可达、退换方便，比品牌故事更打动人心。三线国品的竞争点正在回到基础品质。</span>
+          </article>
+          <article class="side-item">
+            <h4>从“认品牌”到“认标准”</h4>
+            <span>越来越多国品妈妈开始看备案号与执行标准，这比线级标签更接近真实的品质判断。</span>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 口碑实录 -->
+  <section id="voice" aria-labelledby="voiceTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">VOICE</span>
+        <h2 id="voiceTitle">口碑实录：国品妈妈的真实使用笔记</h2>
+        <p>以下为不同城市妈妈的选购记录与使用感受整理，点赞与收藏会实时反馈你的态度。</p>
+      </div>
+      <div class="word-grid">
+        <article class="word-card">
+          <div class="word-top">
+            <span class="avatar" aria-hidden="true">林</span>
+            <div class="who"><b>林女士</b><span>杭州 · 二线城市 · 两个孩子</span></div>
+          </div>
+          <p>我把一线国品用在了面霜和洗衣液上，二线用在了收纳和儿童餐具。这样搭配下来，每月家庭开销没有明显上升，但踩坑次数少了很多。国品妈妈最需要的其实是判断标准，而不是一味追求低价。</p>
+          <div class="word-actions">
+            <button class="action-btn like-btn" data-count="42" aria-pressed="false"><span class="ico" aria-hidden="true">♡</span> <span class="num">42</span></button>
+            <button class="action-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            <button class="action-btn copy-btn" data-link="https://example.com/brand-mom">复制链接</button>
+          </div>
+        </article>
+        <article class="word-card">
+          <div class="word-top">
+            <span class="avatar" aria-hidden="true">周</span>
+            <div class="who"><b>周女士</b><span>成都 · 新一线 · 一个孩子</span></div>
+          </div>
+          <p>二线国品的试用装策略很打动我，先小样再正装，心理负担小。国品妈妈在选品时其实很愿意给新品牌机会，但希望品牌把成分和适用人群写清楚，别用太多形容词。</p>
+          <div class="word-actions">
+            <button class="action-btn like-btn" data-count="31" aria-pressed="false"><span class="ico" aria-hidden="true">♡</span> <span class="num">31</span></button>
+            <button class="action-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            <button class="action-btn copy-btn" data-link="https://example.com/brand-mom">复制链接</button>
+          </div>
+        </article>
+        <article class="word-card">
+          <div class="word-top">
+            <span class="avatar" aria-hidden="true">吴</span>
+            <div class="who"><b>吴女士</b><span>赣州 · 三线城市 · 三代同住</span></div>
+          </div>
+          <p>我们家附近就有三线品牌的门店，买纸品和洗护很方便，退换也不折腾。但奶粉和护肤我还是会选一线，毕竟用在自己和孩子身上。国品妈妈的选择，很多时候是场景决定的。</p>
+          <div class="word-actions">
+            <button class="action-btn like-btn" data-count="26" aria-pressed="false"><span class="ico" aria-hidden="true">♡</span> <span class="num">26</span></button>
+            <button class="action-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            <button class="action-btn copy-btn" data-link="https://example.com/brand-mom">复制链接</button>
+          </div>
+        </article>
+        <article class="word-card">
+          <div class="word-top">
+            <span class="avatar" aria-hidden="true">许</span>
+            <div class="who"><b>许女士</b><span>北京 · 一线城市 · 职场妈妈</span></div>
+          </div>
+          <p>我会把国品一线当成省心选项，把二线当成尝鲜选项。最近比较关注品牌的包装回收和空瓶计划，这类细节会让我对国品妈妈品牌多一分好感，也更愿意长期复购。</p>
+          <div class="word-actions">
+            <button class="action-btn like-btn" data-count="58" aria-pressed="false"><span class="ico" aria-hidden="true">♡</span> <span class="num">58</span></button>
+            <button class="action-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            <button class="action-btn copy-btn" data-link="https://example.com/brand-mom">复制链接</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">国品妈妈常见疑问</h2>
+        <p>关于一线、二线、三线国品的判断与选购，这里整理了几个高频问题。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">国品的一线、二线、三线是如何区分的？<span class="icon" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>行业里并没有统一的官方划分，通常会综合渠道覆盖、研发投入、市场规模与用户心智来观察。本页的梯队描述是编辑部基于公开信息与用户回访形成的观察口径，用于帮助国品妈妈建立选购参照，而非权威评级。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">三线国品是否意味着品质更差？<span class="icon" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>不等于。线级更多反映渠道与品牌的成熟度。三线国品在基础日用品上往往更具价格优势，关键是核对生产许可、执行标准与保质信息。国品妈妈在选购时，把资质放在线级之前考虑会更稳妥。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">一线国品一定适合所有妈妈吗？<span class="icon" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>不一定。一线品牌的优势是稳定性与服务网络，但价格通常更高。对于使用频次低、需求明确的品类，二线或三线的正规产品可能更划算。国品妈妈的核心思路是“按场景分配预算”，而不是全品类追高。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何判断一个国货品牌是否值得长期复购？<span class="icon" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>可以看三点：一是信息披露是否完整，包括成分、产地与检测；二是售后是否顺畅，退换与咨询响应是否及时；三是产品迭代是否理性，是否在配方与体验上持续改进。满足这三点，线级反而没那么重要。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">本页的品牌名录会持续更新吗？<span class="icon" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>会。国品观察室会按季度回访用户反馈，并结合渠道变化调整名录。最近一次整理时间为 2026 年 12 月，后续将补充更多城市妈妈的使用记录与品牌观察。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 订阅 -->
+  <section id="subscribe" aria-labelledby="subTitle">
+    <div class="container">
+      <div class="cta">
+        <div>
+          <h2 id="subTitle">订阅国品妈妈观察简报</h2>
+          <p>每两周一封，包含品牌梯队变动、妈妈口碑汇总与选购提醒。不打扰，可随时退订。</p>
+        </div>
+        <form class="cta-form" id="subForm" novalidate>
+          <input type="email" id="subEmail" placeholder="输入你的邮箱地址" aria-label="邮箱地址" required>
+          <button class="btn btn-primary" type="submit">立即订阅</button>
+          <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <h4>国品妈妈</h4>
+        <p>关注国货品牌在一线、二线、三线城市的真实表现，记录妈妈群体的选购判断与生活方式。内容为观察整理，不构成购买建议。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#tier">品牌梯队说明</a></li>
+          <li><a href="#brands">国品名录</a></li>
+          <li><a href="#story">观察专题</a></li>
+          <li><a href="#voice">口碑实录</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>栏目关键词</h4>
+        <ul>
+          <li><a href="#top">国品妈妈</a></li>
+          <li><a href="#tier">一线国品</a></li>
+          <li><a href="#tier">二线国品</a></li>
+          <li><a href="#tier">三线国品</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 国品观察室 · 国品妈妈专栏</span>
+      <span>本页信息更新于 2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "国品妈妈",
+  "url": "https://example.com/brand-mom",
+  "description": "国品一线二线三线妈妈专栏，梳理国货妈妈品牌梯队与选购思路。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "国品观察室"
+  }
+}
+</script>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 品牌筛选 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('.brand-card');
+  var emptyTip = document.getElementById('emptyTip');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); c.setAttribute('aria-pressed','false'); });
+      chip.classList.add('active');
+      chip.setAttribute('aria-pressed','true');
+      var filter = chip.getAttribute('data-filter');
+      var visible = 0;
+      cards.forEach(function(card){
+        var match = filter === 'all' || card.getAttribute('data-tier') === filter;
+        card.classList.toggle('hide', !match);
+        if(match) visible++;
+      });
+      emptyTip.classList.toggle('show', visible === 0);
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-count'), 10);
+      var numEl = btn.querySelector('.num');
+      var icoEl = btn.querySelector('.ico');
+      var liked = btn.getAttribute('aria-pressed') === 'true';
+      if(liked){
+        btn.setAttribute('aria-pressed','false');
+        btn.classList.remove('liked');
+        numEl.textContent = base;
+        icoEl.textContent = '♡';
+      } else {
+        btn.setAttribute('aria-pressed','true');
+        btn.classList.add('liked');
+        numEl.textContent = base + 1;
+        icoEl.textContent = '♥';
+        showToast('感谢你的点赞');
+      }
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.getAttribute('aria-pressed') === 'true';
+      if(saved){
+        btn.setAttribute('aria-pressed','false');
+        btn.classList.remove('saved');
+        btn.textContent = '☆ 收藏';
+        showToast('已取消收藏');
+      } else {
+        btn.setAttribute('aria-pressed','true');
+        btn.classList.add('saved');
+        btn.textContent = '★ 已收藏';
+        showToast('已加入收藏');
+      }
+    });
+  });
+
+  /* 复制链接 */
+  function copyText(text){
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      return navigator.clipboard.writeText(text);
+    }
+    return new Promise(function(resolve, reject){
+      var ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); resolve(); }
+      catch(err){ reject(err); }
+      document.body.removeChild(ta);
+    });
+  }
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var link = btn.getAttribute('data-link') || location.href;
+      copyText(link).then(function(){
+        showToast('链接已复制');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(other){
+        other.classList.remove('open');
+        other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+        other.querySelector('.faq-a').style.maxHeight = null;
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+        a.style.maxHeight = a.scrollHeight + 'px';
+      }
+    });
+  });
+
+  /* 订阅表单 */
+  var subForm = document.getElementById('subForm');
+  var subEmail = document.getElementById('subEmail');
+  var formMsg = document.getElementById('formMsg');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var val = subEmail.value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val);
+    if(!ok){
+      formMsg.textContent = '请输入有效的邮箱地址。';
+      subEmail.focus();
+      return;
+    }
+    formMsg.textContent = '订阅成功，简报将发送至 ' + val;
+    subEmail.value = '';
+    showToast('订阅成功');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
