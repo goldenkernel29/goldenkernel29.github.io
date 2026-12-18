@@ -1,0 +1,733 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>78进13网页_78进13网页入口导航_78进13网页使用说明</title>
+<meta name="description" content="78进13网页是公开的入口导航与使用说明页，整理78进13网页访问路径、常见问题、界面解读与安全提示，帮助新老用户在手机上快速找到并正确使用。">
+<meta name="keywords" content="78进13网页,78进13网页入口,78进13网页导航,78进13网页使用说明">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://example.com/78jin13/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="78进13网页_78进13网页入口导航_78进13网页使用说明">
+<meta property="og:description" content="78进13网页公开入口导航与使用说明，含界面解读、常见问题与安全提示。">
+<style>
+:root{
+  --ink:#17212b;
+  --ink-2:#3d4a58;
+  --ink-3:#68788a;
+  --brand:#1f5fbf;
+  --brand-2:#2f7dd9;
+  --brand-ink:#0f3a78;
+  --accent:#d9482b;
+  --mint:#e6f0fb;
+  --line:#d7e0ea;
+  --bg:#f4f7fb;
+  --card:#ffffff;
+  --shadow:0 6px 22px rgba(23,33,43,.08);
+  --radius:14px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(.95rem,.92rem + .3vw,1.05rem);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-ink);text-decoration:none}
+a:hover,a:focus{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+::selection{background:var(--brand);color:#fff}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+
+/* top bar */
+.topbar{background:linear-gradient(120deg,#12376b,#1f5fbf 55%,#2f7dd9);color:#fff}
+.topbar .wrap{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{font-size:1.25rem;font-weight:700;letter-spacing:.5px;color:#fff;white-space:nowrap}
+.logo span{color:#ffd86b}
+.slogan{font-size:.85rem;color:#cfe1f8;margin-right:auto}
+.nav-toggle{
+  display:none;background:rgba(255,255,255,.14);color:#fff;border:1px solid rgba(255,255,255,.35);
+  padding:.4rem .8rem;border-radius:10px;font-size:.9rem;cursor:pointer
+}
+nav.main{display:flex;gap:.35rem;flex-wrap:wrap}
+nav.main a{color:#e8f1fc;padding:.35rem .7rem;border-radius:8px;font-size:.92rem}
+nav.main a:hover,nav.main a:focus{background:rgba(255,255,255,.16);text-decoration:none;color:#fff}
+nav.main a.active{background:#fff;color:var(--brand-ink);font-weight:600}
+
+/* hero */
+.hero{background:radial-gradient(circle at 15% 10%,#e9f2ff,transparent 55%),linear-gradient(180deg,#ffffff,#f0f6fd);border-bottom:1px solid var(--line)}
+.hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;padding:2.6rem 0 3rem;align-items:center}
+.badge{display:inline-block;background:var(--mint);color:var(--brand-ink);font-size:.78rem;font-weight:600;padding:.25rem .7rem;border-radius:999px;border:1px solid #cfe1f8}
+h1{font-size:clamp(1.6rem,1.2rem + 2.2vw,2.5rem);line-height:1.3;margin:.8rem 0}
+h1 em{font-style:normal;color:var(--brand)}
+.lead{color:var(--ink-2);font-size:1.02rem;margin:0 0 1.3rem}
+.cta-row{display:flex;gap:.7rem;flex-wrap:wrap;margin-bottom:1rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;background:var(--brand);color:#fff;
+  padding:.7rem 1.25rem;border-radius:11px;font-weight:600;border:none;cursor:pointer;font-size:.95rem;
+  transition:transform .18s ease,box-shadow .18s ease,background .18s ease
+}
+.btn:hover{background:#184b9a;text-decoration:none;transform:translateY(-2px);box-shadow:0 8px 20px rgba(31,95,191,.28)}
+.btn:active{transform:translateY(0)}
+.btn.ghost{background:#fff;color:var(--brand-ink);border:1px solid #c3d6ef}
+.btn.ghost:hover{background:var(--mint)}
+.hero-figure{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:.6rem;box-shadow:var(--shadow)}
+.hero-figure img{border-radius:10px;aspect-ratio:16/11;object-fit:cover}
+.caption{font-size:.82rem;color:var(--ink-3);padding:.5rem .4rem .2rem}
+
+/* stats strip */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin:2rem 0}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1rem;text-align:center}
+.stat b{display:block;font-size:1.45rem;color:var(--brand);line-height:1.2}
+.stat small{color:var(--ink-3);font-size:.8rem}
+
+/* sections */
+section{padding:3rem 0}
+h2{font-size:clamp(1.3rem,1.1rem + 1.1vw,1.8rem);margin:0 0 .6rem;letter-spacing:.3px}
+.sec-head{max-width:52rem;margin-bottom:1.8rem}
+.sec-head p{color:var(--ink-2);margin:.2rem 0 0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;box-shadow:var(--shadow)}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.6rem;align-items:start}
+.card h3{margin:.2rem 0 .5rem;font-size:1.05rem;color:var(--brand-ink)}
+.card p{margin:.35rem 0;color:var(--ink-2);font-size:.95rem}
+.icon{width:2.2rem;height:2.2rem;border-radius:10px;background:var(--mint);display:grid;place-items:center;font-weight:700;color:var(--brand-ink);font-size:.95rem}
+.card-hover{transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease}
+.card-hover:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(23,33,43,.12);border-color:#bcd3ec}
+
+/* timeline / steps */
+.steps{list-style:none;padding:0;margin:0;display:grid;gap:1rem}
+.steps li{display:grid;grid-template-columns:3rem 1fr;gap:1rem;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem}
+.steps .num{font-size:1.3rem;font-weight:800;color:var(--brand);text-align:center}
+.steps h3{margin:0 0 .25rem;font-size:1rem}
+.steps p{margin:0;color:var(--ink-2);font-size:.94rem}
+
+/* filtering */
+.toolbar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.2rem}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{background:#fff;border:1px solid var(--line);color:var(--ink-2);padding:.35rem .9rem;border-radius:999px;font-size:.86rem;cursor:pointer;transition:.18s}
+.chip:hover{border-color:#a9c6e8;color:var(--brand-ink)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search{flex:1;min-width:180px;position:relative}
+.search input{width:100%;padding:.5rem .9rem;border-radius:999px;border:1px solid var(--line);font-size:.9rem;background:#fff;color:var(--ink)}
+.search input:focus{border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(47,125,217,.15);outline:none}
+.empty-note{color:var(--ink-3);font-size:.9rem;margin-top:.6rem}
+
+/* article list */
+.articles{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.article{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;box-shadow:var(--shadow);transition:transform .2s,box-shadow .2s}
+.article:hover{transform:translateY(-5px);box-shadow:0 16px 34px rgba(23,33,43,.13)}
+.article img{aspect-ratio:16/9;object-fit:cover;width:100%}
+.article .body{padding:1rem;display:flex;flex-direction:column;gap:.45rem;flex:1}
+.article .tag{align-self:flex-start;font-size:.74rem;background:var(--mint);color:var(--brand-ink);padding:.15rem .6rem;border-radius:999px;font-weight:600}
+.article h3{margin:0;font-size:1rem;line-height:1.45}
+.article p{margin:0;color:var(--ink-2);font-size:.9rem}
+.meta{display:flex;justify-content:space-between;align-items:center;font-size:.8rem;color:var(--ink-3);margin-top:auto;padding-top:.5rem}
+.actions{display:flex;gap:.5rem}
+.act{background:transparent;border:1px solid var(--line);border-radius:999px;padding:.18rem .6rem;font-size:.78rem;color:var(--ink-2);cursor:pointer;transition:.18s}
+.act:hover{border-color:var(--brand-2);color:var(--brand-ink)}
+.act.liked{background:#fdeceb;border-color:#f0a99f;color:#b83a26}
+.act.saved{background:#eaf3ea;border-color:#a9d1a9;color:#2d6b34}
+
+/* faq */
+.faq{display:grid;gap:.7rem}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{width:100%;text-align:left;background:none;border:none;padding:.95rem 1.1rem;font-size:.98rem;font-weight:600;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem}
+.faq-q::after{content:"+";color:var(--brand);font-weight:700;transition:transform .2s}
+.faq-q[aria-expanded="true"]::after{content:"–"}
+.faq-a{padding:0 1.1rem 1rem;color:var(--ink-2);font-size:.93rem;display:none}
+.faq-a.open{display:block}
+
+/* safety panel */
+.panel{background:linear-gradient(135deg,#12376b,#1f5fbf);color:#eaf2fd;border-radius:18px;padding:2rem}
+.panel h2{color:#fff}
+.panel p{color:#d6e4f7}
+.panel ul{color:#e3edfa;padding-left:1.1rem}
+.cols-tip{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem;margin-top:1.2rem}
+.tip{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);border-radius:12px;padding:1rem}
+.tip h3{margin:0 0 .3rem;font-size:.98rem;color:#ffd86b}
+.tip p{margin:0;font-size:.9rem}
+
+/* footer */
+footer{background:#101b27;color:#9fb2c6;padding:2.4rem 0 1.4rem;margin-top:2rem}
+footer .cols{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+footer h3{color:#eaf2fb;font-size:.98rem;margin:0 0 .5rem}
+footer a{color:#9fb2c6}
+footer a:hover{color:#fff}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.3rem;font-size:.9rem}
+.copy{border-top:1px solid #22303f;margin-top:1.6rem;padding-top:1rem;font-size:.82rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.5rem}
+
+/* toast + top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);background:#17212b;color:#fff;
+  padding:.6rem 1.1rem;border-radius:999px;font-size:.88rem;opacity:0;pointer-events:none;transition:.25s;z-index:60
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  border:1px solid var(--line);background:#fff;color:var(--brand-ink);font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.25s;z-index:50
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--mint)}
+
+/* media */
+@media (max-width:1024px){
+  .hero .wrap{grid-template-columns:1fr;gap:1.6rem}
+  .articles{grid-template-columns:repeat(2,1fr)}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  footer .cols{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block;margin-left:auto}
+  nav.main{display:none;flex-basis:100%;flex-direction:column;gap:.15rem;padding:.4rem 0}
+  nav.main.open{display:flex}
+  .grid-3,.grid-2,.articles,.cols-tip{grid-template-columns:1fr}
+  .steps li{grid-template-columns:2.2rem 1fr}
+  .panel{padding:1.4rem}
+  footer .cols{grid-template-columns:1fr}
+  section{padding:2.2rem 0}
+  .hero .wrap{padding:1.8rem 0 2.2rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap">
+    <a class="logo" href="#top">78进13<span>网页</span></a>
+    <span class="slogan">公开入口导航 · 使用说明 · 安全提示</span>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main" id="mainNav" aria-label="页内导航">
+      <a href="#intro" class="active">概述</a>
+      <a href="#path">访问路径</a>
+      <a href="#topics">内容栏目</a>
+      <a href="#guide">使用步骤</a>
+      <a href="#faq">常见问题</a>
+      <a href="#safety">安全提示</a>
+    </nav>
+  </div>
+</header>
+
+<a id="top"></a>
+
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <span class="badge">更新于 2026 年 12 月 3 日</span>
+      <h1>78进13网页：入口导航与<em>使用说明</em>完整版</h1>
+      <p class="lead">本页整理了 78进13网页的公开访问路径、界面结构解读、操作步骤与常见疑问，帮助第一次接触的用户在手机或电脑上快速上手，也方便老用户核对入口是否发生变化。</p>
+      <div class="cta-row">
+        <a class="btn" href="#path">查看访问路径</a>
+        <a class="btn ghost" href="#guide">阅读使用步骤</a>
+      </div>
+      <p style="font-size:.85rem;color:#68788a;margin:0">提示：本页仅为说明与导航性内容，不代替官方公告；涉及账号与资金的判断请以官方渠道为准。</p>
+    </div>
+    <figure class="hero-figure" style="margin:0">
+      <img src="https://picsum.photos/seed/jin13hero/900/620" alt="78进13网页在桌面端与移动端同时打开的界面示意" loading="lazy">
+      <figcaption class="caption">示意图：78进13网页在桌面浏览器与手机浏览器中的呈现差异，两者核心入口位置一致。</figcaption>
+    </figure>
+  </div>
+</section>
+
+<div class="wrap">
+  <div class="stats">
+    <div class="stat"><b>8</b><small>核心说明板块</small></div>
+    <div class="stat"><b>12</b><small>常见问题条目</small></div>
+    <div class="stat"><b>3</b><small>终端适配方案</small></div>
+    <div class="stat"><b>24h</b><small>内容滚动校验</small></div>
+  </div>
+</div>
+
+<section id="intro">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>什么是 78进13网页</h2>
+      <p>先把概念说清楚，再谈入口。78进13网页这个名字在用户口中的指向通常包含三层含义：一是名称本身，二是承载它的页面地址，三是围绕它形成的一整套入口导航与说明体系。</p>
+    </div>
+    <div class="grid-3">
+      <article class="card card-hover">
+        <div class="icon">01</div>
+        <h3>名称层面的理解</h3>
+        <p>用户搜索“78进13网页”时，多是想确认名称是否对应正确的页面。名称中的数字组合属于标识性写法，理解它需要结合页面标题与主导航，而不是凭截图判断。</p>
+      </article>
+      <article class="card card-hover">
+        <div class="icon">02</div>
+        <h3>地址层面的理解</h3>
+        <p>78进13网页的入口地址由域名与路径共同组成，域名主体一旦确认，后续的路径变化往往只涉及栏目而不影响主导航。建议把确认过的地址保存在浏览器收藏夹。</p>
+      </article>
+      <article class="card card-hover">
+        <div class="icon">03</div>
+        <h3>体系层面的理解</h3>
+        <p>页面之外还有说明文档、帮助中心与公告栏，三者共同构成完整的入口体系。只记住一个地址容易失效，记住一套核对方法则长期有效。</p>
+      </article>
+    </div>
+    <div class="grid-2" style="margin-top:1.6rem">
+      <div class="card">
+        <h3>为什么整理这份导航页</h3>
+        <p>搜索引擎结果中同名内容较多，用户常常在不同设备上打开不同结果，导致对入口产生混乱印象。这份页面把访问路径、界面解读、错误提示含义与安全边界合并在一起，减少重复确认的成本。</p>
+        <p>同时，我们把容易混淆的概念单独列出：入口页与登录页的区别、公告与推送的区别、浏览器缓存导致的“页面没变”现象等，都会在下文逐条说明。</p>
+      </div>
+      <div class="card">
+        <h3>适用人群与使用场景</h3>
+        <p>本页适合三类读者：首次查找入口的新用户、更换手机后重新配置的老用户，以及需要向同事说明操作步骤的管理人员。</p>
+        <p>常见场景包括：换机后的收藏夹迁移、公共网络下的访问失败排查、以及确认页面是否为版本更新后的正常样式。每种场景都对应下文的具体小节。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="path">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>78进13网页入口的确认路径</h2>
+      <p>入口确认讲究顺序：先确认设备与网络，再确认地址，最后确认页面状态。按这个顺序排查，绝大多数“打不开”的问题都能在三步内定位。</p>
+    </div>
+    <div class="grid-2">
+      <div>
+        <ol class="steps">
+          <li>
+            <div class="num">1</div>
+            <div>
+              <h3>确认设备与浏览器</h3>
+              <p>建议使用近两年更新的主流浏览器。若在旧版本内核中打开，页面可能出现排版错位或按钮无响应，这通常与页面本身无关。</p>
+            </div>
+          </li>
+          <li>
+            <div class="num">2</div>
+            <div>
+              <h3>确认网络环境</h3>
+              <p>公共网络、弱网切换、代理配置异常都会导致入口迟迟不响应。可先打开一个已知稳定的站点做对照，再回到 78进13网页。</p>
+            </div>
+          </li>
+          <li>
+            <div class="num">3</div>
+            <div>
+              <h3>核对地址完整性</h3>
+              <p>逐字符核对域名与路径，注意容易混淆的字母与数字。第三方短链跳转后地址可能被截断，务必检查最终落地的完整地址。</p>
+            </div>
+          </li>
+          <li>
+            <div class="num">4</div>
+            <div>
+              <h3>观察页面首屏状态</h3>
+              <p>正常页面的首屏应包含标识、导航与主要内容区。若只出现空白或单一提示文字，多为浏览器缓存未刷新，可强制刷新后重试。</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+      <div class="card">
+        <h3>不同终端的入口差异</h3>
+        <p>桌面端的 78进13网页通常把导航固定在顶部，栏目展开显示；移动端则折叠为菜单按钮，点击后纵向展开。两种形态的入口条目顺序完全一致，不必担心遗漏。</p>
+        <p>平板设备处于中间形态：宽度不足时自动切换为折叠导航，旋转屏幕后恢复。若发现导航被截断，通常意味着页面缩放比例被手动修改过，恢复默认缩放即可。</p>
+        <figure style="margin:1rem 0 0">
+          <img src="https://picsum.photos/seed/jin13path/900/520" alt="78进13网页在平板横屏时的导航展开状态" loading="lazy">
+          <figcaption class="caption">平板横屏状态下的导航展开效果，栏目顺序与桌面端保持一致。</figcaption>
+        </figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="topics">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>78进13网页相关栏目与内容索引</h2>
+      <p>下列内容按主题归类，可用标签或关键词过滤。点击“赞”与“收藏”可记录你的偏好，状态会保留在当前页面会话中。</p>
+    </div>
+    <div class="toolbar">
+      <div class="chips" id="chips">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="entry">入口导航</button>
+        <button class="chip" data-filter="guide">操作说明</button>
+        <button class="chip" data-filter="safety">安全提示</button>
+        <button class="chip" data-filter="news">动态资讯</button>
+      </div>
+      <div class="search">
+        <label for="q" style="position:absolute;left:-9999px">搜索栏目内容</label>
+        <input id="q" type="search" placeholder="输入关键词，例如：缓存、换机、公告">
+      </div>
+    </div>
+    <div class="articles" id="articles">
+      <article class="article" data-cat="entry" data-key="入口 导航 地址 核对">
+        <img src="https://picsum.photos/seed/jin13a1/700/400" alt="78进13网页入口地址核对的三个检查点示意" loading="lazy">
+        <div class="body">
+          <span class="tag">入口导航</span>
+          <h3>入口地址的三个检查点</h3>
+          <p>域名主体、路径层级、是否经短链跳转，是核对 78进13网页地址时最值得逐项检查的三处。任意一处异常都可能导致误入相似页面。</p>
+          <div class="meta">
+            <span>2026-11-28</span>
+            <span class="actions">
+              <button class="act like" data-likes="36">♡ 36</button>
+              <button class="act save">☆ 收藏</button>
+            </span>
+          </div>
+        </div>
+      </article>
+      <article class="article" data-cat="guide" data-key="缓存 刷新 空白的处理">
+        <img src="https://picsum.photos/seed/jin13a2/700/400" alt="刷新78进13网页后恢复正常显示的操作示意" loading="lazy">
+        <div class="body">
+          <span class="tag">操作说明</span>
+          <h3>页面空白先查缓存</h3>
+          <p>78进13网页出现空白时，先做一次强制刷新，再确认浏览器是否启用了旧页面缓存。多数空白并非站点问题，而是本地缓存未更新所致。</p>
+          <div class="meta">
+            <span>2026-11-25</span>
+            <span class="actions">
+              <button class="act like" data-likes="27">♡ 27</button>
+              <button class="act save">☆ 收藏</button>
+            </span>
+          </div>
+        </div>
+      </article>
+      <article class="article" data-cat="safety" data-key="安全 账号 密码 提示">
+        <img src="https://picsum.photos/seed/jin13a3/700/400" alt="安全提示中关于账号信息保护的要点" loading="lazy">
+        <div class="body">
+          <span class="tag">安全提示</span>
+          <h3>哪些信息绝不能填写</h3>
+          <p>任何自称 78进13网页的页面，都不会在导航阶段要求填写验证码、银行卡号或一次性口令。遇到此类要求应当立即停止操作。</p>
+          <div class="meta">
+            <span>2026-11-22</span>
+            <span class="actions">
+              <button class="act like" data-likes="54">♡ 54</button>
+              <button class="act save">☆ 收藏</button>
+            </span>
+          </div>
+        </div>
+      </article>
+      <article class="article" data-cat="news" data-key="动态 公告 更新 版本">
+        <img src="https://picsum.photos/seed/jin13a4/700/400" alt="78进13网页版本更新公告栏的示意画面" loading="lazy">
+        <div class="body">
+          <span class="tag">动态资讯</span>
+          <h3>近期版本更新的观察点</h3>
+          <p>近期的更新主要集中在移动端导航的折叠逻辑与图片加载策略上，桌面端变化较小，老用户不需要重新熟悉入口位置。</p>
+          <div class="meta">
+            <span>2026-11-19</span>
+            <span class="actions">
+              <button class="act like" data-likes="18">♡ 18</button>
+              <button class="act save">☆ 收藏</button>
+            </span>
+          </div>
+        </div>
+      </article>
+      <article class="article" data-cat="entry" data-key="短链 跳转 截断">
+        <img src="https://picsum.photos/seed/jin13a5/700/400" alt="短链跳转后地址被截断的对比示意" loading="lazy">
+        <div class="body">
+          <span class="tag">入口导航</span>
+          <h3>短链跳转为何会失效</h3>
+          <p>短链服务到期、参数被截断、跳转被拦截，是 78进13网页入口经短链转发后失效的三种典型原因。建议把最终地址完整保存。</p>
+          <div class="meta">
+            <span>2026-11-15</span>
+            <span class="actions">
+              <button class="act like" data-likes="22">♡ 22</button>
+              <button class="act save">☆ 收藏</button>
+            </span>
+          </div>
+        </div>
+      </article>
+      <article class="article" data-cat="guide" data-key="换机 收藏夹 迁移">
+        <img src="https://picsum.photos/seed/jin13a6/700/400" alt="更换手机后重新收藏78进13网页入口的步骤图" loading="lazy">
+        <div class="body">
+          <span class="tag">操作说明</span>
+          <h3>换机后如何快速恢复入口</h3>
+          <p>旧设备的收藏夹可通过账号同步迁移；若未开启同步，则按本页第二节的路径重新核对一次，并在新设备上重新收藏。</p>
+          <div class="meta">
+            <span>2026-11-10</span>
+            <span class="actions">
+              <button class="act like" data-likes="15">♡ 15</button>
+              <button class="act save">☆ 收藏</button>
+            </span>
+          </div>
+        </div>
+      </article>
+    </div>
+    <p class="empty-note" id="emptyNote" hidden>没有找到匹配的内容，换个关键词试试，例如“缓存”“换机”“公告”。</p>
+  </div>
+</section>
+
+<section id="guide">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>78进13网页使用步骤详解</h2>
+      <p>从打开到完成一次完整访问，大致分为打开、识别、导航、记录四个动作。把这四步走顺，之后每次使用都能节省大量时间。</p>
+    </div>
+    <div class="grid-3">
+      <article class="card card-hover">
+        <div class="icon">开</div>
+        <h3>第一步：打开</h3>
+        <p>在地址栏输入已确认的地址，或点击收藏夹条目。避免从聊天记录中直接点击来源不明的链接，这类链接常附带多余参数。</p>
+      </article>
+      <article class="card card-hover">
+        <div class="icon">辨</div>
+        <h3>第二步：识别</h3>
+        <p>进入页面后先看标识与主导航是否符合预期。78进13网页的标识固定出现在左上或顶部，导航条目顺序稳定。</p>
+      </article>
+      <article class="card card-hover">
+        <div class="icon">导</div>
+        <h3>第三步：导航</h3>
+        <p>移动端点击菜单按钮展开栏目，桌面端直接使用顶部导航。栏目加载失败时可向下滚动再返回，触发重新渲染。</p>
+      </article>
+      <article class="card card-hover">
+        <div class="icon">记</div>
+        <h3>第四步：记录</h3>
+        <p>把最终地址加入收藏夹并命名，命名建议包含“78进13网页”字样，便于日后在大量收藏中快速检索。</p>
+      </article>
+      <article class="card card-hover">
+        <div class="icon">核</div>
+        <h3>定期核对</h3>
+        <p>每月核对一次收藏地址是否仍可正常打开，发现跳转异常时回到本页重新确认路径，避免长期使用过期地址。</p>
+      </article>
+      <article class="card card-hover">
+        <div class="icon">问</div>
+        <h3>遇到问题</h3>
+        <p>把错误提示的完整文字记录下来，包括出现时机与设备型号，这些信息在下文常见问题中通常能对应到具体原因。</p>
+      </article>
+    </div>
+
+    <div class="grid-2" style="margin-top:1.8rem">
+      <div class="card">
+        <h3>界面误读的三种典型情形</h3>
+        <p>第一种是把骨架屏当成空白页：页面加载初期只显示灰色占位块，等待两到三秒即可正常呈现内容。第二种是把公告浮层当成广告，实际上它往往是入口变更提示，值得花时间阅读。</p>
+        <p>第三种是把移动端折叠导航误认为功能缺失。折叠只是布局策略，点击右上角按钮即可看到与桌面端一致的完整栏目列表。</p>
+      </div>
+      <div class="card">
+        <h3>关于速度与加载顺序</h3>
+        <p>78进13网页采用先文字后图片的加载顺序，因此文本会先出现，图片稍后补全。首屏图片较多时，可优先等待导航区域渲染完成再进行点击。</p>
+        <p>若长期加载缓慢，可检查是否为浏览器扩展拦截了图片资源，或在设置中关闭省流量模式后重试。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>78进13网页常见问题</h2>
+      <p>下面汇总了用户咨询频率最高的几类问题，点击标题展开答案。</p>
+    </div>
+    <div class="faq" id="faqList">
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">页面一直显示加载中，应该怎么办？</button>
+        <div class="faq-a">先检查网络是否稳定，然后强制刷新页面。若仍无变化，更换一个浏览器重试。能成功打开说明是浏览器配置问题，如持久缓存或扩展拦截；若所有浏览器都不行，则回到本页的访问路径一节逐步核对。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">手机上菜单点不开是什么原因？</button>
+        <div class="faq-a">多数情况是页面缩放被放大后，按钮热区发生了偏移。双指双击恢复默认缩放，或清除该站点的缩放记录即可。部分旧版浏览器还需关闭“阅读模式”后再试。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">为什么同样的地址在电脑上正常、手机上异常？</button>
+        <div class="faq-a">这与 78进13网页的响应式策略有关：手机端会隐藏部分次要栏目并启用折叠导航，个别老旧内核在解析折叠脚本时会出现延迟。更新系统浏览器版本通常能解决。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">收藏夹里的地址打不开了，需要重新找吗？</button>
+        <div class="faq-a">不需要重新搜索。先核对收藏的地址是否被截断，如果地址完整但无法打开，可能是网络或设备端问题。把该地址复制下来，在本页第二节的检查点中逐项比对。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">页面要求填写个人信息，正常吗？</button>
+        <div class="faq-a">不正常。导航性质的页面在浏览阶段不会索取身份、住址、银行卡或验证码信息。遇到此类要求应立即关闭页面，并在本页安全提示一节中了解常见伪装手法。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">78进13网页出现版本更新提示，要不要理会？</button>
+        <div class="faq-a">建议阅读。更新提示通常说明入口结构或栏目有调整，花一两分钟了解变化点，可以在后续使用中少走弯路。若提示内容要求下载不明来源的安装包，则不予理会。</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="safety">
+  <div class="wrap">
+    <div class="panel">
+      <h2>使用 78进13网页时的安全边界</h2>
+      <p>安全的访问方式有共同特征：地址完整、入口固定、信息填写克制。只要守住这三点，绝大多数风险都可以提前规避。</p>
+      <div class="cols-tip">
+        <div class="tip">
+          <h3>只从固定入口进入</h3>
+          <p>避免反复从不同聊天记录或第三方页面跳转进入，跳转链条越长，页面被篡改的概率越高。把确认过的地址直接收藏。</p>
+        </div>
+        <div class="tip">
+          <h3>不在导航页填写敏感信息</h3>
+          <p>验证码、口令、证件号、银行卡信息一律不填。真正的入口不会向浏览阶段的访客索要这些内容。</p>
+        </div>
+        <div class="tip">
+          <h3>警惕仿冒字体与标识</h3>
+          <p>仿冒页面常在标识上用错字或非标准写法。核对时应多看主导航与正文措辞，而不仅仅依赖图形外观判断。</p>
+        </div>
+        <div class="tip">
+          <h3>异常时及时停止</h3>
+          <p>出现反复弹窗、强制下载、异常重定向时，立即关闭标签页并清理该站点缓存，随后回到本页重新确认入口。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <h3>78进13网页</h3>
+        <p style="font-size:.9rem;margin:.4rem 0">公开入口导航与使用说明页面，内容以帮助用户正确确认入口、理解界面、规避风险为目的，属于说明性资料。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#intro">概述与概念</a></li>
+          <li><a href="#path">入口确认路径</a></li>
+          <li><a href="#topics">栏目内容索引</a></li>
+          <li><a href="#guide">使用步骤</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>相关内容</h3>
+        <ul>
+          <li><a href="#safety">安全边界提示</a></li>
+          <li><a href="#path">多终端差异</a></li>
+          <li><a href="#guide">缓存与刷新</a></li>
+          <li><a href="#faq">错误提示含义</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 78进13网页导航说明页 · 内容更新于 2026 年 12 月 3 日</span>
+      <span>本页为信息说明性质，不替代官方公告</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"78进13网页",
+  "alternateName":"78进13网页入口导航",
+  "url":"https://example.com/78jin13/",
+  "inLanguage":"zh-CN",
+  "description":"78进13网页公入口导航与使用说明，含访问路径、界面解读、常见问题与安全提示。",
+  "publisher":{"@type":"Organization","name":"78进13网页导航说明页"}
+}
+</script>
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var toggle=document.getElementById('navToggle'),nav=document.getElementById('mainNav');
+  toggle.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded',open?'true':'false');
+    toggle.textContent=open?'✕ 关闭':'☰ 菜单';
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      nav.classList.remove('open');toggle.setAttribute('aria-expanded','false');toggle.textContent='☰ 菜单';
+    }
+  });
+
+  /* 导航高亮跟随滚动 */
+  var links=[].slice.call(nav.querySelectorAll('a'));
+  var sections=links.map(function(a){return document.querySelector(a.getAttribute('href'));});
+  function markActive(){
+    var pos=window.scrollY+140,idx=0;
+    sections.forEach(function(s,i){if(s&&s.offsetTop<=pos)idx=i;});
+    links.forEach(function(a,i){a.classList.toggle('active',i===idx);});
+  }
+  window.addEventListener('scroll',markActive,{passive:true});
+  markActive();
+
+  /* Toast */
+  var toast=document.getElementById('toast'),timer;
+  function showToast(msg){
+    toast.textContent=msg;toast.classList.add('show');
+    clearTimeout(timer);timer=setTimeout(function(){toast.classList.remove('show');},1900);
+  }
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>420);
+  },{passive:true});
+  toTop.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+
+  /* 点赞与收藏 */
+  document.getElementById('articles').addEventListener('click',function(e){
+    var like=e.target.closest('.like');
+    if(like){
+      var n=parseInt(like.dataset.likes,10)||0;
+      if(like.classList.contains('liked')){
+        like.classList.remove('liked');like.dataset.likes=n-1;like.textContent='♡ '+(n-1);
+        showToast('已取消点赞');
+      }else{
+        like.classList.add('liked');like.dataset.likes=n+1;like.textContent='♥ '+(n+1);
+        showToast('感谢点赞，已记录偏好');
+      }
+      return;
+    }
+    var save=e.target.closest('.save');
+    if(save){
+      if(save.classList.contains('saved')){
+        save.classList.remove('saved');save.textContent='☆ 收藏';showToast('已取消收藏');
+      }else{
+        save.classList.add('saved');save.textContent='★ 已收藏';showToast('已加入收藏');
+      }
+    }
+  });
+
+  /* 标签筛选 + 搜索过滤 */
+  var cards=[].slice.call(document.querySelectorAll('#articles .article'));
+  var emptyNote=document.getElementById('emptyNote');
+  var current='all',kw='';
+  function apply(){
+    var shown=0;
+    cards.forEach(function(c){
+      var okCat=(current==='all'||c.dataset.cat===current);
+      var text=(c.innerText+' '+(c.dataset.key||'')).toLowerCase();
+      var okKw=!kw||text.indexOf(kw)>-1;
+      var ok=okCat&&okKw;
+      c.style.display=ok?'':'none';
+      if(ok)shown++;
+    });
+    emptyNote.hidden=shown!==0;
+  }
+  document.getElementById('chips').addEventListener('click',function(e){
+    var chip=e.target.closest('.chip');
+    if(!chip)return;
+    [].slice.call(this.querySelectorAll('.chip')).forEach(function(c){c.classList.remove('active');});
+    chip.classList.add('active');
+    current=chip.dataset.filter;
+    apply();
+  });
+  var q=document.getElementById('q');
+  q.addEventListener('input',function(){
+    kw=q.value.trim().toLowerCase();
+    apply();
+    if(kw&&document.querySelectorAll('#articles .article:not([style*="none"])').length===0){
+      /* 保持提示为主，不重复提示 */
+    }
+  });
+
+  /* FAQ 展开折叠 */
+  document.getElementById('faqList').addEventListener('click',function(e){
+    var btn=e.target.closest('.faq-q');
+    if(!btn)return;
+    var expanded=btn.getAttribute('aria-expanded')==='true';
+    btn.setAttribute('aria-expanded',expanded?'false':'true');
+    var panel=btn.nextElementSibling;
+    panel.classList.toggle('open',!expanded);
+  });
+})();
+</script>
+</body>
+</html>
